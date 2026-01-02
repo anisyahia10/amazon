@@ -1,0 +1,655 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5da0ab2d-9a48-43cd-b297-de0bb71c4175" name="Changes" comment="changement de la class game et reorganisation du code pour etre plus lisible et optimale">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/amazons/AppGUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/amazons/AppGUI.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/amazons/player/BasicPlayer.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/amazons/player/BasicPlayer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/amazons/player/GreedyPlayer.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/amazons/player/GreedyPlayer.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="amazons-template" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="amazons-template" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="amazons-template" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="application" type="c8890929:TasksNode$1" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectId" id="2Xz3Lh3NyAVjxEMBcr3DpLWsRrk" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/amuhome/y23024119/IdeaProjects/color-image-template-baba-et-yahia&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.project.gradle&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Gradle.amazons-template [run]">
+    <configuration name="AmazonTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":app:test" />
+            <option value="--tests" />
+            <option value="&quot;amazons.figures.AmazonTest&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="MatrixBoardTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":app:test" />
+            <option value="--tests" />
+            <option value="&quot;amazons.board.MatrixBoardTest&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="MatrixBoardTest.testInitializeRandom" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":app:test" />
+            <option value="--tests" />
+            <option value="&quot;amazons.board.MatrixBoardTest.testInitializeRandom&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="MatrixBoardTest.testMoveAmazonFigure" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":app:test" />
+            <option value="--tests" />
+            <option value="&quot;amazons.board.MatrixBoardTest.testMoveAmazonFigure&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="amazons-template [run]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="run" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="amazons-template [test]" type="GradleRunConfiguration" factoryName="Gradle">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="--info" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="test" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Gradle.amazons-template [run]" />
+        <item itemvalue="Gradle.AmazonTest" />
+        <item itemvalue="Gradle.MatrixBoardTest" />
+        <item itemvalue="Gradle.MatrixBoardTest.testInitializeRandom" />
+        <item itemvalue="Gradle.MatrixBoardTest.testMoveAmazonFigure" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5da0ab2d-9a48-43cd-b297-de0bb71c4175" name="Changes" comment="tache 18 : implimentation des methodes getWinner hasLost et ajout de methode getAllAmazonPositions" />
+      <created>1699618027902</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1699618027902</updated>
+      <workItem from="1699618029568" duration="29000" />
+      <workItem from="1699618245081" duration="4361000" />
+      <workItem from="1699622689482" duration="14966000" />
+      <workItem from="1700661256553" duration="6198000" />
+      <workItem from="1700667591014" duration="1539000" />
+      <workItem from="1700669144840" duration="3694000" />
+      <workItem from="1700731654217" duration="5891000" />
+      <workItem from="1700741151612" duration="48000" />
+      <workItem from="1700741404757" duration="4811000" />
+      <workItem from="1700750260774" duration="620000" />
+      <workItem from="1700820655249" duration="807000" />
+      <workItem from="1700821464297" duration="3907000" />
+      <workItem from="1700825396055" duration="2582000" />
+      <workItem from="1700830780299" duration="16967000" />
+      <workItem from="1700907439045" duration="3961000" />
+    </task>
+    <task id="LOCAL-00041" summary="creation d'attribut list des figure et le constrictur">
+      <created>1700843008771</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1700843008771</updated>
+    </task>
+    <task id="LOCAL-00042" summary="implimentation de la methode nextFigure">
+      <created>1700843368551</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1700843368551</updated>
+    </task>
+    <task id="LOCAL-00043" summary="creation de class RandomFigureGenerator">
+      <created>1700843791055</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1700843791055</updated>
+    </task>
+    <task id="LOCAL-00044" summary="creation d'attributs et de constrictur pour la class RandomFigureGenerator">
+      <created>1700843930178</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1700843930179</updated>
+    </task>
+    <task id="LOCAL-00045" summary="jai effectuer le teste de la methode initialiszepreset et sa marche bien">
+      <created>1700846775844</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1700846775844</updated>
+    </task>
+    <task id="LOCAL-00046" summary="jai changé la liste des figure dans la class testinitializerandom et le teste marche bien donc la tache 13 est realisé">
+      <created>1700847634785</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1700847634785</updated>
+    </task>
+    <task id="LOCAL-00047" summary="jai supprimé les commentaires inutiles">
+      <created>1701009407682</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1701009407682</updated>
+    </task>
+    <task id="LOCAL-00048" summary="tache 16 : ajoute des attribus et les initialiser">
+      <created>1701015250996</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1701015250996</updated>
+    </task>
+    <task id="LOCAL-00049" summary="tache 16 : implimentation des methode getpositin">
+      <created>1701015591102</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1701015591102</updated>
+    </task>
+    <task id="LOCAL-00050" summary="tache 16 : methode equals">
+      <created>1701015785877</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1701015785877</updated>
+    </task>
+    <task id="LOCAL-00051" summary="tache 16 : methode tostring">
+      <created>1701015819231</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1701015819231</updated>
+    </task>
+    <task id="LOCAL-00052" summary="tache 16 : importer assertj dans  MoveTest et faire le test">
+      <created>1701016332487</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1701016332487</updated>
+    </task>
+    <task id="LOCAL-00053" summary="tache 16 : ajoute de la methode de test tostring">
+      <created>1701016607887</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1701016607887</updated>
+    </task>
+    <task id="LOCAL-00054" summary="tache 16 : ajoute de la methode de test hashcode">
+      <created>1701016674294</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1701016674295</updated>
+    </task>
+    <task id="LOCAL-00055" summary="tache 17 : jai completé la methode initialize de la class clpayer">
+      <created>1701079016070</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1701079016070</updated>
+    </task>
+    <task id="LOCAL-00056" summary="tache 18 : jai completé les deux methode getNumberOfColumns() et getNumberOfRows()">
+      <created>1701079889996</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1701079889996</updated>
+    </task>
+    <task id="LOCAL-00057" summary="tache 18 : jai completé la methode initializeGame">
+      <created>1701083803381</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1701083803381</updated>
+    </task>
+    <task id="LOCAL-00058" summary="tache 18 : jai completé la methode initializeGame et jai fait en commentaire les methode de update">
+      <created>1701090112858</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1701090112858</updated>
+    </task>
+    <task id="LOCAL-00059" summary="tache 18 : implimentation des methodes updateGame updateGameAmazonMove updateGameArrowShot">
+      <created>1701105736040</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1701105736041</updated>
+    </task>
+    <task id="LOCAL-00060" summary="tache 18 : implimentation des methodes getWinner hasLost et ajout de methode getAllAmazonPositions">
+      <created>1701106797963</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1701106797963</updated>
+    </task>
+    <task id="LOCAL-00061" summary="tache 18 : implimentation des methodes hasEnded getPlayer getWinner getPlayerID">
+      <created>1701221307722</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1701221307723</updated>
+    </task>
+    <task id="LOCAL-00062" summary="tache 18 : modification de la methode initializeGame">
+      <created>1701221391359</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1701221391359</updated>
+    </task>
+    <task id="LOCAL-00063" summary="ajoute des test pour les methode movto testGetAccessiblePositions canmove sont des test suplimentere pour assurer le bon fonctionement des methodes">
+      <created>1701221587069</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1701221587069</updated>
+    </task>
+    <task id="LOCAL-00064" summary=" Tâche 19 : sa marche bien avec le terminale">
+      <created>1701221676113</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1701221676113</updated>
+    </task>
+    <task id="LOCAL-00065" summary=" Tâche 20 : sa marche bien avec linterface graphique">
+      <created>1701221735354</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1701221735354</updated>
+    </task>
+    <task id="LOCAL-00066" summary="ajoute des methodes de test suplimentaires a la class amazon pour assurer le bonne fonctionement de la class">
+      <created>1701449121621</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1701449121621</updated>
+    </task>
+    <task id="LOCAL-00067" summary="correction de la methode haslost">
+      <created>1701618558974</created>
+      <option name="number" value="00067" />
+      <option name="presentableId" value="LOCAL-00067" />
+      <option name="project" value="LOCAL" />
+      <updated>1701618558974</updated>
+    </task>
+    <task id="LOCAL-00068" summary="tache 21: creation de la class">
+      <created>1701646448447</created>
+      <option name="number" value="00068" />
+      <option name="presentableId" value="LOCAL-00068" />
+      <option name="project" value="LOCAL" />
+      <updated>1701646448447</updated>
+    </task>
+    <task id="LOCAL-00069" summary="tache 21: creation de constructur basicplayer et initialize">
+      <created>1701646571495</created>
+      <option name="number" value="00069" />
+      <option name="presentableId" value="LOCAL-00069" />
+      <option name="project" value="LOCAL" />
+      <updated>1701646571495</updated>
+    </task>
+    <task id="LOCAL-00070" summary="tache 21: creation de la methode getPositionsAdjacentes">
+      <created>1701646671527</created>
+      <option name="number" value="00070" />
+      <option name="presentableId" value="LOCAL-00070" />
+      <option name="project" value="LOCAL" />
+      <updated>1701646671527</updated>
+    </task>
+    <task id="LOCAL-00071" summary="tache 21: creation de la methode getplayerid">
+      <created>1701646780809</created>
+      <option name="number" value="00071" />
+      <option name="presentableId" value="LOCAL-00071" />
+      <option name="project" value="LOCAL" />
+      <updated>1701646780809</updated>
+    </task>
+    <task id="LOCAL-00072" summary="tache 21: implimentation setPlayerBasic">
+      <created>1701647789919</created>
+      <option name="number" value="00072" />
+      <option name="presentableId" value="LOCAL-00072" />
+      <option name="project" value="LOCAL" />
+      <updated>1701647789919</updated>
+    </task>
+    <task id="LOCAL-00073" summary="tache 21: mettre en commentaire le controller de guiplayer dans la class start et creation de d'instence pour la class basicplayer">
+      <created>1701648221210</created>
+      <option name="number" value="00073" />
+      <option name="presentableId" value="LOCAL-00073" />
+      <option name="project" value="LOCAL" />
+      <updated>1701648221210</updated>
+    </task>
+    <task id="LOCAL-00074" summary="tache 21: creation getboard dans la calss BasicPlayer">
+      <created>1701649007864</created>
+      <option name="number" value="00074" />
+      <option name="presentableId" value="LOCAL-00074" />
+      <option name="project" value="LOCAL" />
+      <updated>1701649007864</updated>
+    </task>
+    <task id="LOCAL-00075" summary="tache 22: creation getboard dans la calss Randomplayer">
+      <created>1701649586495</created>
+      <option name="number" value="00075" />
+      <option name="presentableId" value="LOCAL-00075" />
+      <option name="project" value="LOCAL" />
+      <updated>1701649586495</updated>
+    </task>
+    <task id="LOCAL-00076" summary="tache 22: la class Randomplayer extends basicplayer et changement la methode getPositionsAdjacentes">
+      <created>1701649709774</created>
+      <option name="number" value="00076" />
+      <option name="presentableId" value="LOCAL-00076" />
+      <option name="project" value="LOCAL" />
+      <updated>1701649709774</updated>
+    </task>
+    <task id="LOCAL-00077" summary="tache 22: modification setPlayerRandom dans la class gamecontroller">
+      <created>1701649807268</created>
+      <option name="number" value="00077" />
+      <option name="presentableId" value="LOCAL-00077" />
+      <option name="project" value="LOCAL" />
+      <updated>1701649807268</updated>
+    </task>
+    <task id="LOCAL-00078" summary="tache 22: modification appgui&#10;la tache 22 done">
+      <created>1701649961556</created>
+      <option name="number" value="00078" />
+      <option name="presentableId" value="LOCAL-00078" />
+      <option name="project" value="LOCAL" />
+      <updated>1701649961556</updated>
+    </task>
+    <task id="LOCAL-00079" summary="modification methode shootarow">
+      <created>1701770966816</created>
+      <option name="number" value="00079" />
+      <option name="presentableId" value="LOCAL-00079" />
+      <option name="project" value="LOCAL" />
+      <updated>1701770966816</updated>
+    </task>
+    <task id="LOCAL-00080" summary="tache 23 : creation class GreedyPlayer">
+      <created>1701771461820</created>
+      <option name="number" value="00080" />
+      <option name="presentableId" value="LOCAL-00080" />
+      <option name="project" value="LOCAL" />
+      <updated>1701771461820</updated>
+    </task>
+    <task id="LOCAL-00081" summary="tache 23 : creation de constructure pour la class GreedyPlayer">
+      <created>1701771850811</created>
+      <option name="number" value="00081" />
+      <option name="presentableId" value="LOCAL-00081" />
+      <option name="project" value="LOCAL" />
+      <updated>1701771850811</updated>
+    </task>
+    <task id="LOCAL-00082" summary="tache 23 : implimentation de la methode initialize pour la class GreedyPlayer">
+      <created>1701771921578</created>
+      <option name="number" value="00082" />
+      <option name="presentableId" value="LOCAL-00082" />
+      <option name="project" value="LOCAL" />
+      <updated>1701771921578</updated>
+    </task>
+    <task id="LOCAL-00083" summary="tache 23 : implimentation de la methode play">
+      <created>1701772886436</created>
+      <option name="number" value="00083" />
+      <option name="presentableId" value="LOCAL-00083" />
+      <option name="project" value="LOCAL" />
+      <updated>1701772886436</updated>
+    </task>
+    <task id="LOCAL-00084" summary="tache 23 : implimentation des methodes sum et copy">
+      <created>1701773222703</created>
+      <option name="number" value="00084" />
+      <option name="presentableId" value="LOCAL-00084" />
+      <option name="project" value="LOCAL" />
+      <updated>1701773222704</updated>
+    </task>
+    <task id="LOCAL-00085" summary="tache23: modification de la methode getPositionsAdjacentes">
+      <created>1701773364570</created>
+      <option name="number" value="00085" />
+      <option name="presentableId" value="LOCAL-00085" />
+      <option name="project" value="LOCAL" />
+      <updated>1701773364570</updated>
+    </task>
+    <task id="LOCAL-00086" summary="tache23: jai fait la class GreedyPlayer extends Randomplayer">
+      <created>1701822335409</created>
+      <option name="number" value="00086" />
+      <option name="presentableId" value="LOCAL-00086" />
+      <option name="project" value="LOCAL" />
+      <updated>1701822335409</updated>
+    </task>
+    <task id="LOCAL-00087" summary="tache23: jai fait la class GreedyPlayer extends Randomplayer">
+      <created>1701822451268</created>
+      <option name="number" value="00087" />
+      <option name="presentableId" value="LOCAL-00087" />
+      <option name="project" value="LOCAL" />
+      <updated>1701822451268</updated>
+    </task>
+    <task id="LOCAL-00088" summary="tache23: jai terminé la tache 23">
+      <created>1701823834256</created>
+      <option name="number" value="00088" />
+      <option name="presentableId" value="LOCAL-00088" />
+      <option name="project" value="LOCAL" />
+      <updated>1701823834256</updated>
+    </task>
+    <task id="LOCAL-00089" summary="changement de la class game et reorganisation du code pour etre plus lisible et optimale">
+      <created>1701857797374</created>
+      <option name="number" value="00089" />
+      <option name="presentableId" value="LOCAL-00089" />
+      <option name="project" value="LOCAL" />
+      <updated>1701857797374</updated>
+    </task>
+    <option name="localTasksCounter" value="90" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value=" Tâche 20 : sa marche bien avec linterface graphique" />
+    <MESSAGE value="ajoute des methodes de test suplimentaires a la class amazon pour assurer le bonne fonctionement de la class" />
+    <MESSAGE value="correction de la methode haslost" />
+    <MESSAGE value="tache 21: creation de la class" />
+    <MESSAGE value="tache 21: creation de constructur basicplayer et initialize" />
+    <MESSAGE value="tache 21: creation de la methode getPositionsAdjacentes" />
+    <MESSAGE value="tache 21: creation de la methode play" />
+    <MESSAGE value="tache 21: creation de la methode getplayerid" />
+    <MESSAGE value="tache 21: implimentation setPlayerBasic" />
+    <MESSAGE value="tache 21: mettre en commentaire le controller de guiplayer dans la class start et creation de d'instence pour la class basicplayer" />
+    <MESSAGE value="tache 21: creation getboard dans la calss BasicPlayer" />
+    <MESSAGE value="tache 22: creation getboard dans la calss Randomplayer" />
+    <MESSAGE value="tache 22: la class Randomplayer extends basicplayer et changement la methode getPositionsAdjacentes" />
+    <MESSAGE value="tache 22: modification setPlayerRandom dans la class gamecontroller" />
+    <MESSAGE value="tache 22: modification appgui&#10;la tache 22 done" />
+    <MESSAGE value="modification methode shootarow" />
+    <MESSAGE value="tache 23 : creation class GreedyPlayer" />
+    <MESSAGE value="tache 23 : creation de constructure pour la class GreedyPlayer" />
+    <MESSAGE value="tache 23 : implimentation de la methode initialize pour la class GreedyPlayer" />
+    <MESSAGE value="tache 23 : implimentation de la methode play" />
+    <MESSAGE value="tache 23 : implimentation des methodes sum et copy" />
+    <MESSAGE value="tache23: modification de la methode getPositionsAdjacentes" />
+    <MESSAGE value="tache23: jai fait la class GreedyPlayer extends Randomplayer" />
+    <MESSAGE value="tache23: jai terminé la tache 23" />
+    <MESSAGE value="changement de la class game et reorganisation du code pour etre plus lisible et optimale" />
+    <option name="LAST_COMMIT_MESSAGE" value="changement de la class game et reorganisation du code pour etre plus lisible et optimale" />
+  </component>
+</project>

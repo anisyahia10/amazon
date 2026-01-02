@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="Gradle: org.openjfx:javafx-controls:win:21.0.1">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-controls/21.0.1/f97557705aba7fb552fe1bf6e4bdb72bab1924ba/javafx-controls-21.0.1-win.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-controls/21.0.1/77d225d623f76d41b8a589f482ec3c09b2c47ef9/javafx-controls-21.0.1-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

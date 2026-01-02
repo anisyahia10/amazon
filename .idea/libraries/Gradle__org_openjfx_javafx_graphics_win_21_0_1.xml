@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="Gradle: org.openjfx:javafx-graphics:win:21.0.1">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-graphics/21.0.1/f92cc4656711f2ce8b1928d3b063fd4746ea23e4/javafx-graphics-21.0.1-win.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.openjfx/javafx-graphics/21.0.1/a0c336120a01e2c6837e36440cf75ff516449602/javafx-graphics-21.0.1-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
